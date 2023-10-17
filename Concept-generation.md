@@ -47,15 +47,8 @@ Team 9 | Functions from User Perspective | Functions from Designer perspective |
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   | Activity 2 - Function Tree (
-![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146163972/02273fe3-7005-46ad-a087-6dd437fc5077)
+![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146163972/d0b3f4a4-0f59-4920-9943-a1b694434cb9)
 ) |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
