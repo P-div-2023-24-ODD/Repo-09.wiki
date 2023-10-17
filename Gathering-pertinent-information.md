@@ -1,8 +1,8 @@
 > Track based (REFERENCE LINK:- https://youtu.be/xcIUMs6Z99s?feature=shared)
                  
 1. tracks                      
-2.stability                   
-3.load capacity            
+2. stability                   
+3. load capacity            
 
 > Domestic(REFERENCE LINK:-https://youtu.be/s7mK7LKuOak?feature=shared)
 
