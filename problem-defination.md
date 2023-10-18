@@ -25,23 +25,14 @@ TEAM Number -9 |Roof top food food serving bot   |   |   |   |   |   |  
 17 | do you need any display or greetings to customer? | yes,greetings should be there if possible the menu option also | yes |   |   |   |   |  
 19 | do you need any payment procedure? | yes | yes |   |   |   |   |  
 20 | what type of payments do you need? | through upi,card,cash |   | yes |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  | Problem Definition |   |   |   |  
+  
+
+  
+  ###  Problem Definition 
+
+ 
   | roof top food serving bot is a machine which servers the food through roof top and its outer layer is made up of metal. the budget of this bot is 5000 rupees. the machine is accurate and gives the hyginic service to the customer and it is user friendly the weight of the bot is 5kg and it cannot carry more than carry 3kg while serving. it can carry 5 items per service 2 for beverges and 3 for food.the food is delivered safely and faster  and has the very well indications to the customers and the owner and has the warranty of one year |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
+   
 
 <!--EndFragment-->
 </body>
