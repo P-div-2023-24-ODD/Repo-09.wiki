@@ -33,3 +33,7 @@ Pulley
 Metal Wire
 
 ![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/935f1a08-5c0a-4c7d-aa4d-f25006e570b0)
+
+Wheel 
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/15da7ac0-cbbb-4250-b860-47cf3c2cf0bd)
