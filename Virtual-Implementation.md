@@ -16,6 +16,10 @@ Pulley
 
 ![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/6cc73d27-fd98-48d4-9dcf-8e5111a20e90)
 
+**CIRCUIT DIAGRAM**
+ 
+![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/53659c3a-2ea2-450e-be61-17591aae9563)
+
 **Flow Chart**
 
 ![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/cdd95f78-7941-4479-9979-8694efc3ea19)
