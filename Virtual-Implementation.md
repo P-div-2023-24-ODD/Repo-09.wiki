@@ -18,6 +18,7 @@ Pulley
 
 **CIRCUIT DIAGRAM**
  
+![WhatsApp Image 2023-11-20 at 08 50 18_9469c62a](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146163972/baf50875-1076-4b9e-8194-1283fac31327)
 
 
 **Flow Chart**
