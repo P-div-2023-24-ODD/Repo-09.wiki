@@ -18,7 +18,7 @@ Pulley
 
 **CIRCUIT DIAGRAM**
  
-![image](https://github.com/P-div-2023-24-ODD/Repo-09/assets/146164919/53659c3a-2ea2-450e-be61-17591aae9563)
+
 
 **Flow Chart**
 
